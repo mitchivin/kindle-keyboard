@@ -4,7 +4,7 @@ The 2010 Kindle Keyboard for the browser and as a desktop widget for Windows, wi
 
 **[Download for Windows](https://github.com/mitchivin/kindle-keyboard/releases/latest) · [Open live demo](https://mitchivin.github.io/kindle-keyboard/) · [Explore in DoodleDev](https://doodledev.app/builds/#kindle-keyboard)**
 
-Current release: **1.0.0**. Free to use. Works on desktop and phone.
+Current release: **1.0.1**. Free to use. Works on desktop and phone.
 
 ![Kindle Keyboard with its list of books on the screen](assets/kindle-keyboard-home-1920x1080.webp)
 
